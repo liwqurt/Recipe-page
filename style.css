@@ -1,0 +1,150 @@
+@import url('https://fonts.googleapis.com/css2?family=Young+Serif&display=swap');
+
+@import url('https://fonts.googleapis.com/css2?family=Outfit:wght@100..900&display=swap');
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Young Serif", serif;
+  font-family: "Outfit", sans-serif;
+}
+
+body{
+  background-color:  hsl(30, 54%, 90%);
+  margin-left: 25vw ;
+  margin-right: 25vw;
+  margin-top:10vh;
+}
+
+.container{
+  background-color: white;
+  padding: 30px;
+  border-radius: 20px;
+  justify-content: center;
+}
+
+.container img{
+  width: 100%;
+  height: auto;
+  display: block;
+  border-radius: 20px;
+}
+
+.container h1{
+  font-family: "Young Serif", serif;
+  font-size: 46px;
+  margin-top: 20px;
+  margin-bottom:20px ;
+  font-weight: 400;
+  color: hsl(24, 5%, 18%);
+}
+
+.lol{
+  color: hsl(30, 10%, 34%);
+  font-weight: 400;
+  font-size: 16px;
+  letter-spacing: 1px;
+}
+
+.okay{
+  color: hsl(332, 51%, 32%);
+  font-size: 20px;
+  font-weight: 610;
+}
+
+.time{
+  border-radius: 7px;
+  padding: 20px 30px;
+  width:100%;
+  background-color: hsl(330, 100%, 98%);
+  list-style-position: inside;
+  margin-bottom: 3px;
+  margin-top: 35px;
+}
+
+.first{
+  color: hsl(30, 10%, 34%);
+  font-size: 16px;
+  padding: 20px;
+}
+
+
+.total{
+  margin-bottom: 10px;
+}
+
+.preparation{
+  margin-bottom: 10px;
+}
+
+.cooking{
+  margin-bottom: 10px;
+}
+
+h2{
+  font-family: "Young Serif", serif;
+  font-size: 28px;
+  font-weight: 400;
+  color: hsl(14, 45%, 36%);
+  margin-bottom: 10px;
+}
+
+.second{
+  color: hsl(30, 10%, 34%);
+  font-size: 16px;
+  padding: 10px;
+  margin-left: 20px;
+}
+
+.egg{
+  margin-bottom: 10px;
+}
+
+.cheese{
+  margin-bottom: 10px;
+}
+
+.line{
+  border-top:0.5px solid hsl(32, 13%, 75%);
+  margin: 20px 0;
+  margin-bottom: 30px;
+}
+
+.third{
+  color: hsl(30, 10%, 34%);
+  font-size: 16px;
+  padding: 10px;
+  margin-left: 20px;
+}
+
+.wow{
+  color: hsl(30, 10%, 34%);
+  font-size: 16px;
+margin-bottom: 10px;}
+
+.with th,.with td{
+  padding: 10px;
+  border-bottom:0.5px solid hsl(32, 13%, 75%);
+  width: 100vw;
+}
+
+th{
+  color: hsl(332, 51%, 32%);
+  padding-right: 0px;
+}
+
+.with td{
+  padding-left: 30px;
+}
+
+td{
+  padding-left: 30px;
+  color:hsl(30, 10%, 34%) ;
+}
+
+
+.num{
+  font-weight: bold;
+}
